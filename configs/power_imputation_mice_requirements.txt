@@ -1,0 +1,14 @@
+# Python 3.14; install in a project venv with --system-site-packages.
+numpy==2.4.2
+pandas==3.0.1
+scipy==1.17.1
+matplotlib==3.10.8
+statsmodels==0.15.0
+miceforest==6.0.5
+lightgbm==4.6.0
+pyarrow==26.0.0
+formulaic==1.2.2
+patsy==1.0.3
+interface-meta==2.0.1
+narwhals==2.27.1
+wrapt==2.5.1

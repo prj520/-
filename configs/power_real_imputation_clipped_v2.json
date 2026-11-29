@@ -1,0 +1,14 @@
+{
+  "run_id": "power_real_imputation_clipped_v2_20261022",
+  "parent_config": "configs/power_real_imputation_v1.json",
+  "data_directory": "data_processed/power/real_imputation_clipped_v2_20261022",
+  "report_directory": "outputs/power_imputation/real_clipped_v2_20261022",
+  "method": "calendar_ar1_mi",
+  "postprocess": "max_generated_missing_samples_with_zero",
+  "refit": false,
+  "resample": false,
+  "modify_observations": false,
+  "weather_allowed": false,
+  "forecast_experiments_allowed": false,
+  "authorization": "User requested the established real imputation with negative samples clipped to zero on 2026-10-22"
+}

@@ -1,0 +1,51 @@
+__pycache__/
+*.py[cod]
+node_modules/
+.venv-imputation/
+
+# Received source material and large resumable weather caches.
+data_raw/power/*.csv
+data_raw/assets/gem/*.xlsx
+data_raw/geography/*.geojson
+data_raw/weather_era5/
+data_raw/weather_nwp/
+docs/plan/*.docx
+docs/archive/
+
+# Derived data and generated artifacts; keep code and documentation versioned.
+data_processed/power/
+data_processed/weather_era5/
+data_processed/weather_nwp/
+data_processed/pilot_2026-07/
+docs/data_dictionary/*.xlsx
+docs/data_dictionary/*.ndjson
+docs/reports/**/*.xlsx
+docs/reports/**/*.ndjson
+outputs/figures/*.png
+outputs/models/*
+!outputs/models/README.md
+
+# Workstation settings, external materials and local migration paths.
+.codex/
+.env
+.env.*
+!.env.example
+src/preprocess/migrate_legacy_layout.ps1
+docs/plan/
+references/
+
+# Publish aggregate experiment results, not raw time series or slide work files.
+outputs/.ppt_build*/
+outputs/presentations/
+outputs/*.log
+outputs/metrics/**/validation_predictions.csv
+outputs/metrics/**/development_days.csv
+outputs/imputation_validation/**/*
+!outputs/imputation_validation/**/
+!outputs/imputation_validation/**/method_summary.csv
+!outputs/imputation_validation/**/*.md
+outputs/power_imputation/**/*
+!outputs/power_imputation/**/
+!outputs/power_imputation/**/quality_summary.json
+!outputs/power_imputation/**/integrity_checks.json
+!outputs/power_imputation/**/*.md

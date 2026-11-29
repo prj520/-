@@ -1,0 +1,23 @@
+{
+  "run_id": "power_real_imputation_v1_20261021",
+  "completed_at_utc": "2026-10-21T04:46:29.643386+00:00",
+  "calendar_slots": 44160,
+  "observed_preserved": 42528,
+  "filled_slots": 1632,
+  "gap_count": 8,
+  "n_imputations": 100,
+  "generated_values": 163200,
+  "negative_sample_count": 3319,
+  "negative_sample_fraction": 0.020337009803921568,
+  "negative_point_count": 0,
+  "weather_used": false,
+  "real_gap_truth_available": false,
+  "forecast_experiments_started": false,
+  "original_zero_count": 33,
+  "software": {
+    "python": "3.14.2",
+    "numpy": "2.4.2",
+    "pandas": "3.0.1",
+    "scipy": "1.17.1"
+  }
+}

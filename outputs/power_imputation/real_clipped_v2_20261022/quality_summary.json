@@ -1,0 +1,22 @@
+{
+  "run_id": "power_real_imputation_clipped_v2_20261022",
+  "calendar_slots": 44160,
+  "observed_preserved": 42528,
+  "original_zero_count": 33,
+  "filled_slots": 1632,
+  "gap_count": 8,
+  "n_imputations": 100,
+  "generated_values": 163200,
+  "negative_samples_before": 3319,
+  "negative_samples_after": 0,
+  "timestamps_with_clipped_samples": 530,
+  "median_values_changed": 0,
+  "original_missing_copy_preserved": true,
+  "refit": false,
+  "resample": false,
+  "weather_used": false,
+  "forecast_experiments_started": false,
+  "completed_at_utc": "2026-10-22T05:00:19.623740+00:00",
+  "parent_config": "configs/power_real_imputation_v1.json",
+  "postprocess": "max_generated_missing_samples_with_zero"
+}

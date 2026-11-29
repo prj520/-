@@ -1,0 +1,20 @@
+{
+  "run_id": "power_imputation_full_v2_20261017",
+  "base_config": "configs/power_imputation_validation_v0.json",
+  "mice_config": "configs/power_imputation_mice_v1.json",
+  "output_directory": "outputs/imputation_validation/full_v2_20261017",
+  "sample_directory": "data_processed/power/imputation_validation_full_v2",
+  "fit_scope": "all_observed_2025-05-28_to_2026-08-30_except_current_artificial_gap",
+  "include_previous_holdout": true,
+  "methods": ["linear", "pchip", "seasonal_median", "calendar_mi", "calendar_ar1_mi", "mice_pmm_mi", "mice_rf_pmm_mi"],
+  "reuse_original_method_seeds": true,
+  "n_imputations": 100,
+  "features": "v0_calendar_with_original_case_midpoint_and_14_day_numeric_scale",
+  "natural_missing_policy": "retain_nan_exclude_from_fitting_and_output",
+  "masking_policy": "one_original_case_at_a_time",
+  "weather_allowed": false,
+  "real_gap_filling_allowed": false,
+  "point_estimate": "sample_median",
+  "interval_probability": 0.9,
+  "ranking_metric": "case_mean_mae"
+}

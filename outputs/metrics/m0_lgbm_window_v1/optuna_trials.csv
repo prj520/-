@@ -1,0 +1,4 @@
+number,value,datetime_start,datetime_complete,duration,params_window_days,system_attrs_grid_id,system_attrs_search_space,state
+0,1759.4055760245221,2026-11-28 01:26:02.125042,2026-11-28 01:26:07.545283,0 days 00:00:05.420241,3,0,"{'window_days': [1, 2, 3]}",COMPLETE
+1,1757.5134875272354,2026-11-28 01:26:07.545617,2026-11-28 01:26:11.036253,0 days 00:00:03.490636,2,1,"{'window_days': [1, 2, 3]}",COMPLETE
+2,1750.0652359614464,2026-11-28 01:26:11.036458,2026-11-28 01:26:12.802970,0 days 00:00:01.766512,1,2,"{'window_days': [1, 2, 3]}",COMPLETE

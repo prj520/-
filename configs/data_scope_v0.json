@@ -1,0 +1,9 @@
+{
+  "scope_id": "model_window_v0",
+  "start_date_local": "2025-05-28",
+  "end_date_local": "2026-08-30",
+  "target": "renewable_total",
+  "expected_complete_days": 443,
+  "raw_data_policy": "preserve_full_source_without_deletion",
+  "reason": "Exclude the 99-day target gap ending on 2025-05-27; retain a contiguous analysis calendar from the first observed day after that gap."
+}

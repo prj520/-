@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "calendar_slots": 44160,
+  "observations_unchanged": 42528,
+  "real_missing_filled": 1632,
+  "gap_count": 8,
+  "complete_imputations": 100,
+  "original_missing_copy_preserved": true,
+  "all_33_original_zeros_preserved": true,
+  "known_values_unchanged_in_all_100_versions": true,
+  "joint_draws_reproduced_from_seed": true,
+  "negative_samples_not_clipped": true,
+  "protected_files_unchanged": true,
+  "real_gap_mae_computable": false,
+  "weather_used": false,
+  "forecast_experiments_started": false
+}
